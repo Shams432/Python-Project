@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Aero Max 1",
+    "category": "Performance",
+    "price": 199.0,
+    "rating": 4.8,
+    "stock": 24,
+    "releaseDate": "2026-03-12",
+    "colorway": "Carbon / Aqua"
+  },
+  {
+    "id": 2,
+    "name": "Cyber Pulse",
+    "category": "Lifestyle",
+    "price": 245.0,
+    "rating": 4.6,
+    "stock": 18,
+    "releaseDate": "2026-02-27",
+    "colorway": "White / Neon Blue"
+  },
+  {
+    "id": 3,
+    "name": "Apex Runner",
+    "category": "Performance",
+    "price": 180.0,
+    "rating": 4.7,
+    "stock": 0,
+    "releaseDate": "2026-01-19",
+    "colorway": "Slate Grey / Teal"
+  },
+  {
+    "id": 4,
+    "name": "Neon Flux",
+    "category": "Lifestyle",
+    "price": 215.0,
+    "rating": 4.5,
+    "stock": 12,
+    "releaseDate": "2026-04-01",
+    "colorway": "Bubblegum / Purple"
+  },
+  {
+    "id": 5,
+    "name": "Strata Glide",
+    "category": "Performance",
+    "price": 220.0,
+    "rating": 4.9,
+    "stock": 30,
+    "releaseDate": "2026-03-05",
+    "colorway": "Black / Mint"
+  },
+  {
+    "id": 6,
+    "name": "Pulse Sprint",
+    "category": "Training",
+    "price": 160.0,
+    "rating": 4.4,
+    "stock": 20,
+    "releaseDate": "2026-02-08",
+    "colorway": "Crimson / Graphite"
+  },
+  {
+    "id": 7,
+    "name": "Orbit Low",
+    "category": "Lifestyle",
+    "price": 175.0,
+    "rating": 4.3,
+    "stock": 26,
+    "releaseDate": "2026-01-28",
+    "colorway": "Ivory / Gold"
+  },
+  {
+    "id": 8,
+    "name": "Phantom Strike",
+    "category": "Performance",
+    "price": 205.0,
+    "rating": 4.7,
+    "stock": 15,
+    "releaseDate": "2026-03-21",
+    "colorway": "Nightshade / Silver"
+  },
+  {
+    "id": 9,
+    "name": "Eclipse Runner",
+    "category": "Training",
+    "price": 185.0,
+    "rating": 4.5,
+    "stock": 22,
+    "releaseDate": "2026-02-14",
+    "colorway": "Midnight / Cyan"
+  },
+  {
+    "id": 10,
+    "name": "Halo Drift",
+    "category": "Lifestyle",
+    "price": 190.0,
+    "rating": 4.6,
+    "stock": 16,
+    "releaseDate": "2026-03-30",
+    "colorway": "Pearl / Lavender"
+  },
+  {
+    "id": 11,
+    "name": "Vapor Surge",
+    "category": "Performance",
+    "price": 230.0,
+    "rating": 4.8,
+    "stock": 10,
+    "releaseDate": "2026-04-02",
+    "colorway": "Electric Blue / Black"
+  },
+  {
+    "id": 12,
+    "name": "Stellar Pack",
+    "category": "Lifestyle",
+    "price": 170.0,
+    "rating": 4.2,
+    "stock": 28,
+    "releaseDate": "2026-01-10",
+    "colorway": "Sand / Coral"
+  },
+  {
+    "id": 13,
+    "name": "Quartz Shift",
+    "category": "Performance",
+    "price": 210.0,
+    "rating": 4.9,
+    "stock": 14,
+    "releaseDate": "2026-03-17",
+    "colorway": "Arctic / Steel"
+  },
+  {
+    "id": 14,
+    "name": "Lunar Trail",
+    "category": "Training",
+    "price": 165.0,
+    "rating": 4.4,
+    "stock": 19,
+    "releaseDate": "2026-02-22",
+    "colorway": "Forest / Neon"
+  },
+  {
+    "id": 15,
+    "name": "my kids",
+    "category": "kids",
+    "price": 15000.0,
+    "rating": 4.0,
+    "stock": 500,
+    "releaseDate": "2024-12-25",
+    "colorway": "lime"
+  },
+  {
+    "id": 16,
+    "name": "air jordan",
+    "category": "women",
+    "price": 30000.0,
+    "rating": 4.0,
+    "stock": 10,
+    "releaseDate": "2020-08-15",
+    "colorway": "red"
+  }
+]

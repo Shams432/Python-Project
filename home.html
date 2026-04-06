@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,700;0,800;1,800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#f3bf26",
+              "primary": "#c3f5ff",
+              "on-surface": "#e5e2e1",
+              "tertiary-fixed": "#ffdf96",
+              "error": "#ffb4ab",
+              "on-background": "#e5e2e1",
+              "inverse-on-surface": "#313030",
+              "surface-bright": "#393939",
+              "tertiary-container": "#fec931",
+              "on-primary": "#00363d",
+              "primary-fixed": "#9cf0ff",
+              "on-tertiary": "#3e2e00",
+              "inverse-surface": "#e5e2e1",
+              "surface-container-lowest": "#0e0e0e",
+              "on-secondary-container": "#d5b5ff",
+              "primary-fixed-dim": "#00daf3",
+              "on-primary-fixed-variant": "#004f58",
+              "surface-dim": "#131313",
+              "on-secondary": "#450086",
+              "secondary-fixed": "#eddcff",
+              "surface-container-low": "#1c1b1b",
+              "on-surface-variant": "#bac9cc",
+              "on-tertiary-fixed": "#251a00",
+              "tertiary": "#ffeac0",
+              "on-primary-container": "#00626e",
+              "on-secondary-fixed": "#290055",
+              "on-tertiary-fixed-variant": "#594400",
+              "secondary-container": "#6e06d0",
+              "primary-container": "#00e5ff",
+              "background": "#131313",
+              "secondary": "#d8b9ff",
+              "inverse-primary": "#006875",
+              "error-container": "#93000a",
+              "secondary-fixed-dim": "#d8b9ff",
+              "surface-container-high": "#2a2a2a",
+              "outline-variant": "#3b494c",
+              "on-error": "#690005",
+              "on-error-container": "#ffdad6",
+              "surface-container-highest": "#353534",
+              "on-tertiary-container": "#6f5500",
+              "surface-container": "#201f1f",
+              "on-primary-fixed": "#001f24",
+              "surface-tint": "#00daf3",
+              "surface": "#131313",
+              "on-secondary-fixed-variant": "#6200bc",
+              "surface-variant": "#353534",
+              "outline": "#849396"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-mesh-gradient {
+            background: radial-gradient(circle at 50% -20%, #00626e 0%, transparent 50%),
+                        radial-gradient(circle at 0% 100%, #131313 0%, transparent 40%);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(0, 229, 255, 0.4);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary selection:text-on-primary overflow-hidden">
+<!-- TopAppBar Fragment (Integrated as per JSON) -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="flex items-center justify-center p-2 text-on-surface-variant hover:text-primary transition-colors duration-300 active:scale-95">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-2xl font-black italic tracking-tighter text-primary bg-gradient-to-br from-[#c3f5ff] to-[#00e5ff] bg-clip-text text-transparent">Nexus</h1>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="home.html">Home</a>
+<a class="hover:text-primary transition-colors" href="category.html">Category</a>
+<a class="hover:text-primary transition-colors" href="product.html">Product</a>
+</div>
+<button class="flex items-center justify-center p-2 text-on-surface-variant hover:text-primary transition-colors duration-300 active:scale-95">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</nav>
+<!-- Hero Content Canvas -->
+<main class="relative h-screen w-full flex flex-col items-center justify-center overflow-hidden bg-mesh-gradient">
+<!-- Ambient Background Glow -->
+<div class="absolute inset-0 pointer-events-none">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 blur-[120px] rounded-full"></div>
+</div>
+<!-- Hero Typography -->
+<div class="relative z-10 text-center px-6 mt-12">
+<p class="font-label text-label-sm uppercase tracking-[0.3em] text-primary mb-4 opacity-80">Collection 001</p>
+<h2 class="font-headline text-7xl md:text-9xl font-extrabold tracking-tighter text-on-surface leading-none">
+                THE KINETIC <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary-container to-secondary">VAULT</span>
+</h2>
+</div>
+<!-- Hero Image (Sneaker Artifact) -->
+<div class="relative w-full max-w-5xl h-3/5 flex items-center justify-center group">
+<img class="w-full h-full object-contain transform rotate-[-15deg] scale-110 drop-shadow-[0_20px_50px_rgba(0,229,255,0.3)] transition-transform duration-700 hover:rotate-[-10deg]" data-alt="Futuristic neon lime green sneaker hovering in dark space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqPSiQX9LG-L8NnCcd2JLjWddcnXy7b48quENh_kgmLu4ox-SF0rv7lzPt2q9tJNXvG5C5IXCcmtCd9k8vmddJoJL7InLpy4NuX_NKew9Hc7DRHKXxMFiuAyJtJGso_qNysrbj-FhuTrha6-RNGgnD9g9_uIC7sxtmASg5Gy0LoedLfrQN9Z462W7C960EETscZbHyAYxFA9X78VnO5kVWC2aTeyFKnKXUMaxwTa3ahmpAe6N-ZkpDHGk8T6yb4BWqHJ1zE5_SEHg"/>
+<!-- Floating Spec Labels (Cinematic Detail) -->
+<div class="absolute top-1/4 left-10 md:left-24 bg-surface-container-lowest/40 backdrop-blur-md p-4 rounded-lg border border-outline-variant/10 hidden md:block">
+<p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Model ID</p>
+<p class="font-headline font-bold text-primary">NX-ZENITH.01</p>
+</div>
+<div class="absolute bottom-1/4 right-10 md:right-24 bg-surface-container-lowest/40 backdrop-blur-md p-4 rounded-lg border border-outline-variant/10 hidden md:block">
+<p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant">Traction Matrix</p>
+<p class="font-headline font-bold text-primary">88.5 GHZ</p>
+</div>
+</div>
+<!-- Interaction Zone (Swipe to Continue) -->
+<div class="absolute bottom-12 flex flex-col items-center gap-6">
+<div class="flex flex-col items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl animate-bounce" data-icon="keyboard_double_arrow_up">keyboard_double_arrow_up</span>
+<p class="font-label text-label-sm uppercase tracking-[0.2em] font-semibold text-on-surface/60">Swipe to continue</p>
+</div>
+<!-- Subtle Visual Anchor Glow -->
+<div class="w-32 h-[2px] bg-gradient-to-r from-transparent via-primary to-transparent opacity-40 shadow-[0_0_12px_rgba(0,229,255,0.6)]"></div>
+</div>
+</main>
+<!-- Contextual FAB Suppression: Hero screen does not render secondary actions to maintain focus -->
+</body></html>

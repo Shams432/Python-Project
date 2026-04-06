@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#f3bf26",
+              "primary": "#c3f5ff",
+              "on-surface": "#e5e2e1",
+              "tertiary-fixed": "#ffdf96",
+              "error": "#ffb4ab",
+              "on-background": "#e5e2e1",
+              "inverse-on-surface": "#313030",
+              "surface-bright": "#393939",
+              "tertiary-container": "#fec931",
+              "on-primary": "#00363d",
+              "primary-fixed": "#9cf0ff",
+              "on-tertiary": "#3e2e00",
+              "inverse-surface": "#e5e2e1",
+              "surface-container-lowest": "#0e0e0e",
+              "on-secondary-container": "#d5b5ff",
+              "primary-fixed-dim": "#00daf3",
+              "on-primary-fixed-variant": "#004f58",
+              "surface-dim": "#131313",
+              "on-secondary": "#450086",
+              "secondary-fixed": "#eddcff",
+              "surface-container-low": "#1c1b1b",
+              "on-surface-variant": "#bac9cc",
+              "on-tertiary-fixed": "#251a00",
+              "tertiary": "#ffeac0",
+              "on-primary-container": "#00626e",
+              "on-secondary-fixed": "#290055",
+              "on-tertiary-fixed-variant": "#594400",
+              "secondary-container": "#6e06d0",
+              "primary-container": "#00e5ff",
+              "background": "#131313",
+              "secondary": "#d8b9ff",
+              "inverse-primary": "#006875",
+              "error-container": "#93000a",
+              "secondary-fixed-dim": "#d8b9ff",
+              "surface-container-high": "#2a2a2a",
+              "outline-variant": "#3b494c",
+              "on-error": "#690005",
+              "on-error-container": "#ffdad6",
+              "surface-container-highest": "#353534",
+              "on-tertiary-container": "#6f5500",
+              "surface-container": "#201f1f",
+              "on-primary-fixed": "#001f24",
+              "surface-tint": "#00daf3",
+              "surface": "#131313",
+              "on-secondary-fixed-variant": "#6200bc",
+              "surface-variant": "#353534",
+              "outline": "#849396"
+            },
+            fontFamily: {
+              "plus-jakarta": ["Plus Jakarta Sans"],
+              "inter": ["Inter"],
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Inter', sans-serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .glass-card {
+            background: rgba(42, 42, 42, 0.4);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed w-full top-0 z-50 bg-surface/70 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="p-2 transition-transform active:scale-95 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<h1 class="text-2xl font-black italic tracking-tighter text-primary bg-gradient-to-br from-[#c3f5ff] to-[#00e5ff] bg-clip-text text-transparent font-plus-jakarta">Nexus</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 transition-transform active:scale-95 text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+<div class="mt-3 hidden md:flex items-center gap-6 text-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="home.html">Home</a>
+<a class="hover:text-primary transition-colors" href="category.html">Category</a>
+<a class="hover:text-primary transition-colors" href="product.html">Product</a>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-screen-xl mx-auto">
+<!-- Hero Section / Editorial Title -->
+<section class="mb-12">
+<div class="flex flex-col gap-2">
+<span class="font-inter text-[10px] uppercase tracking-[0.2em] font-semibold text-primary">Curated Collection</span>
+<h2 class="font-plus-jakarta text-5xl md:text-7xl font-bold tracking-tight text-on-surface">The Kinetic <br/><span class="text-primary-container">Vault.</span></h2>
+</div>
+</section>
+<!-- Filter Chips (Custom Component) -->
+<section class="flex gap-3 overflow-x-auto hide-scrollbar mb-10 pb-2">
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-gradient-to-br from-[#c3f5ff] to-[#00e5ff] text-surface-container-lowest font-inter text-xs font-bold uppercase tracking-wider">All Artifacts</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-surface-container-high border border-outline-variant/10 text-on-surface-variant font-inter text-xs font-semibold uppercase tracking-wider hover:bg-surface-container-highest transition-colors">Performance</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-surface-container-high border border-outline-variant/10 text-on-surface-variant font-inter text-xs font-semibold uppercase tracking-wider hover:bg-surface-container-highest transition-colors">Lifestyle</button>
+<button class="whitespace-nowrap px-6 py-2 rounded-full bg-surface-container-high border border-outline-variant/10 text-on-surface-variant font-inter text-xs font-semibold uppercase tracking-wider hover:bg-surface-container-highest transition-colors">Limited</button>
+</section>
+<!-- 2-Column Product Grid -->
+<div class="grid grid-cols-2 gap-x-6 gap-y-12">
+<!-- PRODUCTS_START -->
+<div class="group relative flex flex-col">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Aero Max 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASgVg3BPS9QF_RSF0KwH0JhdT8wtgYVwmCow_auzPPRUvJUm4FNpXvAKqZgqSnZ4qIQps-QQT1iQMrnh5Oeo5Uc8kn1AxGlHYPg24VEu-vr_zLgZiMJktQWzrC_rVm1BUGkcd1vz9OI15lkYonaAFxMXHHUNMV5nnbCT9J6ZsAy7shRZtGlHKTVcbNVOTtOQrKpfwfU6kba6lYnKDG8uP4ZLxGc_ZOji1DO41tQVq54Jy2OoR0ELvJzqhhC6QfeEpKF_Oeb0-rUTU"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Aero Max 1</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$199.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Performance</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col pt-8">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Cyber Pulse" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq4wFYcp1tyZ5cN7bks789_ue5pl-g9_zNqB7uXnXwROAHzWF9GJdRGJZ53nKGBXuRX_gQX6rF12umnZoPnDwniq4IZrHBaqVJhoJ-N6hzGw7_9vT2MOo4J-9scxQv_4rcZMPkqmtxYMqFkSrs-lidWZsdMIO5hOjfeh1E5secEM42G-Lorj3DHd6yfpdO233v9ykvn6I_dIrUSbv1aq1xBH1JBv_dbqWs_zLpbSx2dBXCKDXw7kfzEnErXWWKCYaZ7rvAE7DNxSw"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Cyber Pulse</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$245.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Lifestyle</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Apex Runner" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxXspAzDmp8-aV49f6mCA3PlvQ3jREklYsjUR0JikXJU36TXpYiiwuipYdgiuoXnZuho0e0yVhqX2WdgCVz-ukX81IMy9IOKjyTPn8jDoxRLPIi5v4NL27R3zqMxC0y8e7cbPKz1lSflVHDSCWMYGrG3A6oF5S8VXIZ4kuO-lISSJc0oMRveJP7V3Q5J4AhSaPbhc3819Iz2LKn-K6iyVAwsHWOmV2R53ulLYuFGNK3gViAxxa3hd7ha7U-OHwxt2Fbf01VSX6HgQ"/>
+<div class="absolute top-4 left-4 bg-tertiary-container px-3 py-1 rounded-full"><span class="text-[10px] font-inter font-black text-on-tertiary tracking-widest uppercase">Sold Out</span></div>
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Apex Runner</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$180.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Performance</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col pt-8">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Neon Flux" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe0YuiS9D6mjjv8fIb431-xQRvR5WNf2wgadfM4dTf4PR2Au2K8pA1FL6R9ZsmXi3zSyhIeKk-_ibbwHOjz_OWovkS0bj4JUskc8faDTEt_2Xa1V_jJIcdVF8cF3tzMdPqdTJJP-kXBNznOZYbatVQBpAbpUll3LGHV8bNcpiiPVxeT3cC7adHO3jlapNqwdAw5EH8Hc8wC6Y2De7Q2A5L7s_QnB8jeBFjNv4DunLorjhdWM8yEzU5myxmQB0dhJpHokpNEMKNnaw"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Neon Flux</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$215.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Lifestyle</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Strata Glide" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASgVg3BPS9QF_RSF0KwH0JhdT8wtgYVwmCow_auzPPRUvJUm4FNpXvAKqZgqSnZ4qIQps-QQT1iQMrnh5Oeo5Uc8kn1AxGlHYPg24VEu-vr_zLgZiMJktQWzrC_rVm1BUGkcd1vz9OI15lkYonaAFxMXHHUNMV5nnbCT9J6ZsAy7shRZtGlHKTVcbNVOTtOQrKpfwfU6kba6lYnKDG8uP4ZLxGc_ZOji1DO41tQVq54Jy2OoR0ELvJzqhhC6QfeEpKF_Oeb0-rUTU"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Strata Glide</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$220.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Performance</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col pt-8">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Pulse Sprint" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq4wFYcp1tyZ5cN7bks789_ue5pl-g9_zNqB7uXnXwROAHzWF9GJdRGJZ53nKGBXuRX_gQX6rF12umnZoPnDwniq4IZrHBaqVJhoJ-N6hzGw7_9vT2MOo4J-9scxQv_4rcZMPkqmtxYMqFkSrs-lidWZsdMIO5hOjfeh1E5secEM42G-Lorj3DHd6yfpdO233v9ykvn6I_dIrUSbv1aq1xBH1JBv_dbqWs_zLpbSx2dBXCKDXw7kfzEnErXWWKCYaZ7rvAE7DNxSw"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Pulse Sprint</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$160.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Training</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Orbit Low" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxXspAzDmp8-aV49f6mCA3PlvQ3jREklYsjUR0JikXJU36TXpYiiwuipYdgiuoXnZuho0e0yVhqX2WdgCVz-ukX81IMy9IOKjyTPn8jDoxRLPIi5v4NL27R3zqMxC0y8e7cbPKz1lSflVHDSCWMYGrG3A6oF5S8VXIZ4kuO-lISSJc0oMRveJP7V3Q5J4AhSaPbhc3819Iz2LKn-K6iyVAwsHWOmV2R53ulLYuFGNK3gViAxxa3hd7ha7U-OHwxt2Fbf01VSX6HgQ"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Orbit Low</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$175.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Lifestyle</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col pt-8">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Phantom Strike" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe0YuiS9D6mjjv8fIb431-xQRvR5WNf2wgadfM4dTf4PR2Au2K8pA1FL6R9ZsmXi3zSyhIeKk-_ibbwHOjz_OWovkS0bj4JUskc8faDTEt_2Xa1V_jJIcdVF8cF3tzMdPqdTJJP-kXBNznOZYbatVQBpAbpUll3LGHV8bNcpiiPVxeT3cC7adHO3jlapNqwdAw5EH8Hc8wC6Y2De7Q2A5L7s_QnB8jeBFjNv4DunLorjhdWM8yEzU5myxmQB0dhJpHokpNEMKNnaw"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Phantom Strike</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$205.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Performance</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Eclipse Runner" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASgVg3BPS9QF_RSF0KwH0JhdT8wtgYVwmCow_auzPPRUvJUm4FNpXvAKqZgqSnZ4qIQps-QQT1iQMrnh5Oeo5Uc8kn1AxGlHYPg24VEu-vr_zLgZiMJktQWzrC_rVm1BUGkcd1vz9OI15lkYonaAFxMXHHUNMV5nnbCT9J6ZsAy7shRZtGlHKTVcbNVOTtOQrKpfwfU6kba6lYnKDG8uP4ZLxGc_ZOji1DO41tQVq54Jy2OoR0ELvJzqhhC6QfeEpKF_Oeb0-rUTU"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Eclipse Runner</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$185.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Training</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col pt-8">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Halo Drift" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq4wFYcp1tyZ5cN7bks789_ue5pl-g9_zNqB7uXnXwROAHzWF9GJdRGJZ53nKGBXuRX_gQX6rF12umnZoPnDwniq4IZrHBaqVJhoJ-N6hzGw7_9vT2MOo4J-9scxQv_4rcZMPkqmtxYMqFkSrs-lidWZsdMIO5hOjfeh1E5secEM42G-Lorj3DHd6yfpdO233v9ykvn6I_dIrUSbv1aq1xBH1JBv_dbqWs_zLpbSx2dBXCKDXw7kfzEnErXWWKCYaZ7rvAE7DNxSw"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Halo Drift</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$190.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Lifestyle</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Vapor Surge" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxXspAzDmp8-aV49f6mCA3PlvQ3jREklYsjUR0JikXJU36TXpYiiwuipYdgiuoXnZuho0e0yVhqX2WdgCVz-ukX81IMy9IOKjyTPn8jDoxRLPIi5v4NL27R3zqMxC0y8e7cbPKz1lSflVHDSCWMYGrG3A6oF5S8VXIZ4kuO-lISSJc0oMRveJP7V3Q5J4AhSaPbhc3819Iz2LKn-K6iyVAwsHWOmV2R53ulLYuFGNK3gViAxxa3hd7ha7U-OHwxt2Fbf01VSX6HgQ"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Vapor Surge</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$230.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Performance</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col pt-8">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Stellar Pack" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe0YuiS9D6mjjv8fIb431-xQRvR5WNf2wgadfM4dTf4PR2Au2K8pA1FL6R9ZsmXi3zSyhIeKk-_ibbwHOjz_OWovkS0bj4JUskc8faDTEt_2Xa1V_jJIcdVF8cF3tzMdPqdTJJP-kXBNznOZYbatVQBpAbpUll3LGHV8bNcpiiPVxeT3cC7adHO3jlapNqwdAw5EH8Hc8wC6Y2De7Q2A5L7s_QnB8jeBFjNv4DunLorjhdWM8yEzU5myxmQB0dhJpHokpNEMKNnaw"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Stellar Pack</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$170.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Lifestyle</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Quartz Shift" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASgVg3BPS9QF_RSF0KwH0JhdT8wtgYVwmCow_auzPPRUvJUm4FNpXvAKqZgqSnZ4qIQps-QQT1iQMrnh5Oeo5Uc8kn1AxGlHYPg24VEu-vr_zLgZiMJktQWzrC_rVm1BUGkcd1vz9OI15lkYonaAFxMXHHUNMV5nnbCT9J6ZsAy7shRZtGlHKTVcbNVOTtOQrKpfwfU6kba6lYnKDG8uP4ZLxGc_ZOji1DO41tQVq54Jy2OoR0ELvJzqhhC6QfeEpKF_Oeb0-rUTU"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Quartz Shift</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$210.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Performance</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col pt-8">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="Lunar Trail" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCq4wFYcp1tyZ5cN7bks789_ue5pl-g9_zNqB7uXnXwROAHzWF9GJdRGJZ53nKGBXuRX_gQX6rF12umnZoPnDwniq4IZrHBaqVJhoJ-N6hzGw7_9vT2MOo4J-9scxQv_4rcZMPkqmtxYMqFkSrs-lidWZsdMIO5hOjfeh1E5secEM42G-Lorj3DHd6yfpdO233v9ykvn6I_dIrUSbv1aq1xBH1JBv_dbqWs_zLpbSx2dBXCKDXw7kfzEnErXWWKCYaZ7rvAE7DNxSw"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">Lunar Trail</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$165.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">Training</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="my kids" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxXspAzDmp8-aV49f6mCA3PlvQ3jREklYsjUR0JikXJU36TXpYiiwuipYdgiuoXnZuho0e0yVhqX2WdgCVz-ukX81IMy9IOKjyTPn8jDoxRLPIi5v4NL27R3zqMxC0y8e7cbPKz1lSflVHDSCWMYGrG3A6oF5S8VXIZ4kuO-lISSJc0oMRveJP7V3Q5J4AhSaPbhc3819Iz2LKn-K6iyVAwsHWOmV2R53ulLYuFGNK3gViAxxa3hd7ha7U-OHwxt2Fbf01VSX6HgQ"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">my kids</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$15000.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">kids</span>
+</div>
+</div>
+</div>
+<div class="group relative flex flex-col pt-8">
+<div class="aspect-[4/5] bg-surface-container-high rounded-lg overflow-hidden relative mb-6 transition-transform duration-500 group-hover:scale-[1.02]">
+<img alt="air jordan" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe0YuiS9D6mjjv8fIb431-xQRvR5WNf2wgadfM4dTf4PR2Au2K8pA1FL6R9ZsmXi3zSyhIeKk-_ibbwHOjz_OWovkS0bj4JUskc8faDTEt_2Xa1V_jJIcdVF8cF3tzMdPqdTJJP-kXBNznOZYbatVQBpAbpUll3LGHV8bNcpiiPVxeT3cC7adHO3jlapNqwdAw5EH8Hc8wC6Y2De7Q2A5L7s_QnB8jeBFjNv4DunLorjhdWM8yEzU5myxmQB0dhJpHokpNEMKNnaw"/>
+
+</div>
+<div class="flex flex-col gap-1 px-2">
+<h3 class="font-plus-jakarta text-xl font-bold tracking-tight group-hover:text-primary transition-colors">air jordan</h3>
+<div class="flex justify-between items-center">
+<span class="font-inter text-sm font-semibold text-on-surface-variant">$30000.00</span>
+<span class="font-inter text-[10px] text-outline uppercase tracking-tighter">women</span>
+</div>
+</div>
+</div>
+<!-- PRODUCTS_END -->
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 right-0 z-50 pointer-events-none">
+<div class="max-w-screen-xl mx-auto flex justify-center pb-8 px-6">
+<div class="floating pill rounded-full overflow-hidden bg-surface-container-lowest/70 backdrop-blur-md shadow-[0_0_32px_rgba(0,229,255,0.15)] pointer-events-auto">
+<div class="flex justify-around items-center w-full p-2 gap-1">
+<!-- Home (Active) -->
+<button class="flex flex-col items-center justify-center bg-gradient-to-br from-[#c3f5ff] to-[#00e5ff] text-surface rounded-full px-6 py-2 scale-105 transition-transform cubic-bezier(0.4,0,0.2,1)">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-inter text-[8px] uppercase tracking-widest font-bold mt-0.5">Home</span>
+</button>
+<!-- Search -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all duration-300 rounded-full">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+<span class="font-inter text-[8px] uppercase tracking-widest font-semibold mt-0.5">Search</span>
+</button>
+<!-- Cart -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all duration-300 rounded-full">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+<span class="font-inter text-[8px] uppercase tracking-widest font-semibold mt-0.5">Cart</span>
+</button>
+<!-- Profile -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all duration-300 rounded-full">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-inter text-[8px] uppercase tracking-widest font-semibold mt-0.5">Profile</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+</body></html>

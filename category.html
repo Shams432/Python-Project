@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#f3bf26",
+              "primary": "#c3f5ff",
+              "on-surface": "#e5e2e1",
+              "tertiary-fixed": "#ffdf96",
+              "error": "#ffb4ab",
+              "on-background": "#e5e2e1",
+              "inverse-on-surface": "#313030",
+              "surface-bright": "#393939",
+              "tertiary-container": "#fec931",
+              "on-primary": "#00363d",
+              "primary-fixed": "#9cf0ff",
+              "on-tertiary": "#3e2e00",
+              "inverse-surface": "#e5e2e1",
+              "surface-container-lowest": "#0e0e0e",
+              "on-secondary-container": "#d5b5ff",
+              "primary-fixed-dim": "#00daf3",
+              "on-primary-fixed-variant": "#004f58",
+              "surface-dim": "#131313",
+              "on-secondary": "#450086",
+              "secondary-fixed": "#eddcff",
+              "surface-container-low": "#1c1b1b",
+              "on-surface-variant": "#bac9cc",
+              "on-tertiary-fixed": "#251a00",
+              "tertiary": "#ffeac0",
+              "on-primary-container": "#00626e",
+              "on-secondary-fixed": "#290055",
+              "on-tertiary-fixed-variant": "#594400",
+              "secondary-container": "#6e06d0",
+              "primary-container": "#00e5ff",
+              "background": "#131313",
+              "secondary": "#d8b9ff",
+              "inverse-primary": "#006875",
+              "error-container": "#93000a",
+              "secondary-fixed-dim": "#d8b9ff",
+              "surface-container-high": "#2a2a2a",
+              "outline-variant": "#3b494c",
+              "on-error": "#690005",
+              "on-error-container": "#ffdad6",
+              "surface-container-highest": "#353534",
+              "on-tertiary-container": "#6f5500",
+              "surface-container": "#201f1f",
+              "on-primary-fixed": "#001f24",
+              "surface-tint": "#00daf3",
+              "surface": "#131313",
+              "on-secondary-fixed-variant": "#6200bc",
+              "surface-variant": "#353534",
+              "outline": "#849396"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-effect {
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .neon-glow {
+            box-shadow: 0 0 32px rgba(0, 229, 255, 0.15);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed w-full top-0 z-50 bg-surface/70 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="p-2 transition-transform active:scale-95 duration-150">
+<span class="material-symbols-outlined text-on-surface">menu</span>
+</button>
+<h1 class="text-2xl font-black italic tracking-tighter text-primary bg-gradient-to-br from-[#c3f5ff] to-[#00e5ff] bg-clip-text text-transparent">Nexus</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 hover:text-primary transition-colors duration-300">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+<div class="mt-3 hidden md:flex items-center gap-6 text-sm text-on-surface-variant">
+<a class="hover:text-primary transition-colors" href="home.html">Home</a>
+<a class="hover:text-primary transition-colors" href="category.html">Category</a>
+<a class="hover:text-primary transition-colors" href="product.html">Product</a>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 pb-32 px-6 max-w-screen-xl mx-auto w-full">
+<!-- Header Section -->
+<section class="mb-12">
+<span class="font-label text-label-sm uppercase tracking-widest font-semibold text-primary mb-2 block">Curation</span>
+<h2 class="font-headline text-5xl md:text-7xl font-bold tracking-tight text-on-surface">SELECT YOUR<br/><span class="text-primary italic">ARCHIVE</span></h2>
+</section>
+<!-- Categories Stack -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Category: Men -->
+<div class="group relative h-[450px] rounded-lg overflow-hidden bg-surface-container-high transition-all duration-300 hover:scale-[1.02] cursor-pointer">
+<div class="absolute inset-0 z-0">
+<img alt="Men's high-top performance sneaker" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity duration-500" data-alt="High-end leather basketball sneaker in dark colors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAibzganlrO6rFFHo756U0wKPewz7Spd6NMlgYAGxNHMx6x8lkJ0jyRtrHoJcYzXHRI7I5Sdms_KQXFXPGxcUWY4g9yhXbMXR1XoSdAQoLQv9PuggVk0A3DklzY-1Usa8XbA2UPNzfNUqfTSciG8RfZ2INfuBlp8utop8T7u8FMlyARkZWWVrGpyxAXp_IcjQkGztPKOjgfDd8Nvh7bpLdxEkWI4R_jAwtOIvqD0WJAy1w3KCbpzFcXYekRWSUfUE4tl-bIVwM06mw"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20 w-full">
+<div class="flex items-center gap-2 mb-4">
+<span class="h-[2px] w-8 bg-primary shadow-[0_0_8px_rgba(0,229,255,1)]"></span>
+<span class="font-label text-label-sm uppercase tracking-widest text-primary font-bold">Category 01</span>
+</div>
+<h3 class="font-headline text-4xl font-black italic text-on-surface group-hover:translate-x-2 transition-transform duration-300">MEN</h3>
+<p class="text-on-surface-variant font-body text-sm mt-2 max-w-[200px]">Engineered for performance and cultural dominance.</p>
+</div>
+<div class="absolute top-6 right-6 z-20 opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="bg-primary p-3 rounded-full text-surface shadow-[0_0_20px_rgba(0,229,255,0.4)]">
+<span class="material-symbols-outlined">arrow_outward</span>
+</div>
+</div>
+</div>
+<!-- Category: Women -->
+<div class="group relative h-[450px] rounded-lg overflow-hidden bg-surface-container-high transition-all duration-300 hover:scale-[1.02] cursor-pointer">
+<div class="absolute inset-0 z-0">
+<img alt="Women's stylish lifestyle sneaker" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity duration-500" data-alt="Clean white and pastel lifestyle sneakers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXjUnBGP5JtaI8t1FcaO1wVgt7bICvnYpXWh0klEoxIYzYGtoMA5U9FYX0VwjRCwTa5jNFH9DCOdA5LD4oOcZEKXepCF8Ek1qX9mSweXajgAEcTe66eI2BL6IUtdyHBXG-tpxDn8Ms5LGDCbrXDDW0YDLoDBhcryEVnLb_v2MeIXK3NgSlv9OF_8tnnAwU5Lq0-sU0ipp3rU6DIW8mFRaAjdZ9l2llYkRVybEIK8pvU7RHq0QmwS7OskaU_VMV9HBy9rLM6E22NVw"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20 w-full">
+<div class="flex items-center gap-2 mb-4">
+<span class="h-[2px] w-8 bg-primary shadow-[0_0_8px_rgba(0,229,255,1)]"></span>
+<span class="font-label text-label-sm uppercase tracking-widest text-primary font-bold">Category 02</span>
+</div>
+<h3 class="font-headline text-4xl font-black italic text-on-surface group-hover:translate-x-2 transition-transform duration-300">WOMEN</h3>
+<p class="text-on-surface-variant font-body text-sm mt-2 max-w-[200px]">A fusion of high-fashion aesthetics and comfort.</p>
+</div>
+<div class="absolute top-6 right-6 z-20 opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="bg-primary p-3 rounded-full text-surface shadow-[0_0_20px_rgba(0,229,255,0.4)]">
+<span class="material-symbols-outlined">arrow_outward</span>
+</div>
+</div>
+</div>
+<!-- Category: Kids -->
+<div class="group relative h-[450px] rounded-lg overflow-hidden bg-surface-container-high transition-all duration-300 hover:scale-[1.02] cursor-pointer">
+<div class="absolute inset-0 z-0">
+<img alt="Vibrant kids sneakers" class="w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity duration-500" data-alt="Colorful small sneakers for children" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNnAvlKslCYnsBRF6B5yDX6O0k-3ggewJUNHivKWaiuoVq-jaZd_HpyeM1UE1NoDLGouDp40uOE8f8nycIIEr4J4VuIdJ2nicmk1cA004HhGKgJiAREpIi7kSKq-VVT1m8FeRsSnvjewEHB6TnUK_a8CYUXaSyXviRtvbDgpTVOw_RcF2_r-Pq-RJ7Fzv0niCcvohKYXh3IVrN1_iO2v4zYOK5yVJW12ud1lRzny0f_Q-kqAJY2xF2lZ4rHRhq-cKMNupA04ytzBw"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10"></div>
+<div class="absolute bottom-0 left-0 p-8 z-20 w-full">
+<div class="flex items-center gap-2 mb-4">
+<span class="h-[2px] w-8 bg-primary shadow-[0_0_8px_rgba(0,229,255,1)]"></span>
+<span class="font-label text-label-sm uppercase tracking-widest text-primary font-bold">Category 03</span>
+</div>
+<h3 class="font-headline text-4xl font-black italic text-on-surface group-hover:translate-x-2 transition-transform duration-300">KIDS</h3>
+<p class="text-on-surface-variant font-body text-sm mt-2 max-w-[200px]">Small scales, massive impact for the next gen.</p>
+</div>
+<div class="absolute top-6 right-6 z-20 opacity-0 group-hover:opacity-100 transition-opacity">
+<div class="bg-primary p-3 rounded-full text-surface shadow-[0_0_20px_rgba(0,229,255,0.4)]">
+<span class="material-symbols-outlined">arrow_outward</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Section Asymmetric -->
+<section class="mt-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1">
+<h4 class="font-headline text-3xl font-bold text-on-surface mb-6 leading-tight">THE VAULT IS OPEN. EXPLORE LIMITED RELEASES.</h4>
+<p class="text-on-surface-variant body-md mb-8">Access the most exclusive drops from Jordan, Nike, and Adidas. Our digital archive updates in real-time, ensuring you never miss a beat in the culture.</p>
+<button class="px-8 py-4 rounded-xl bg-gradient-to-br from-[#c3f5ff] to-[#00e5ff] text-surface font-headline font-bold text-lg shadow-[0_0_32px_rgba(0,229,255,0.25)] hover:shadow-[0_0_48px_rgba(0,229,255,0.4)] transition-all active:scale-95">
+                    VIEW ALL COLLECTIONS
+                </button>
+</div>
+<div class="order-1 md:order-2 relative aspect-square rounded-lg bg-surface-container overflow-hidden">
+<img alt="Neon green sneaker detail" class="w-full h-full object-cover mix-blend-screen opacity-80" data-alt="Close up of neon green performance sneaker" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKjl4XYfAhPpPYX3jgkFJwuFEmDcyP-eRdM6lX4BWObO4MCwlliuHrgOIfOfkDYJ9ZW-Q7_fy9mvNVesiR5KI-Fp5OCOSj6f0eO6gwA8Uex0upY4EW9AD0znRb9hTFbnWvRZTbkSmVA2GVJc4kMRffRecJKN7MIdPHX-1EvlQ5v5tmiLjF-yGelhUUG2-rae6i_LkToZSVEOA-GCIBvSf0N161R1S5h0vQ-00aXFsYbiLt6YO8PrcfouIchlUM1e7gFTbkSHuNKLo"/>
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent"></div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 right-0 z-50">
+<div class="floating pill mx-6 mb-8 rounded-full overflow-hidden bg-surface-container-lowest/70 backdrop-blur-md shadow-[0_0_32px_rgba(0,229,255,0.15)] max-w-lg md:mx-auto">
+<div class="flex justify-around items-center w-full p-2">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all duration-300 rounded-full" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1">Home</span>
+</a>
+<!-- Search -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#c3f5ff] to-[#00e5ff] text-surface rounded-full px-6 py-2 scale-105 shadow-lg" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">search</span>
+<span class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1">Search</span>
+</a>
+<!-- Cart -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all duration-300 rounded-full" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1">Cart</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-2 hover:bg-surface-container-high transition-all duration-300 rounded-full" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-inter text-[10px] uppercase tracking-widest font-semibold mt-1">Profile</span>
+</a>
+</div>
+</div>
+</nav>
+</body></html>
